@@ -1,0 +1,27 @@
+{
+  "name": "macshadey-dark",
+  "displayName": "Macshadey Dark",
+  "description": "Dark slate UI with impact-based coloring.",
+  "version": "1.0.0",
+  "publisher": "tomgehrke",
+  "author": "Tom Gehrke",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomgehrke/macshadey-dark-vscode-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Macshadey Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/macshadey-dark.json"
+      }
+    ]
+  }
+}
