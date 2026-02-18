@@ -12,7 +12,7 @@
     "tab.activeBackground": "#1C2433",
     "tab.activeForeground": "#FFFFFF",
     "tab.activeBorder": "#1C2433",
-    "tab.activeBorderTop": "#00E5FF",
+    "tab.activeBorderTop": "#C26600",
     "tab.inactiveBackground": "#131924",
     "tab.inactiveForeground": "#334155",
     "tab.border": "#131924",
@@ -39,7 +39,7 @@
         "meta"
       ],
       "settings": {
-        "foreground": "#94A3B8"
+        "foreground": "#8a9cb4"
       }
     },
     {
@@ -57,7 +57,7 @@
         "comment"
       ],
       "settings": {
-        "foreground": "#64748B",
+        "foreground": "#737c88",
         "fontStyle": "italic"
       }
     },
@@ -69,7 +69,7 @@
         "keyword.other.DDL.sql"
       ],
       "settings": {
-        "foreground": "#FF3B30",
+        "foreground": "#ff5850",
         "fontStyle": "bold"
       }
     },
@@ -90,7 +90,7 @@
         "support.function.aggregate.sql"
       ],
       "settings": {
-        "foreground": "#FFCC00"
+        "foreground": "#ffde58"
       }
     },
     {
@@ -110,7 +110,7 @@
         "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#A67CFF"
+        "foreground": "#c1a4ff"
       }
     },
     {
