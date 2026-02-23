@@ -3,7 +3,8 @@
   "displayName": "Macshadey Dark",
   "description": "Dark slate UI with impact-based coloring.",
   "version": "1.0.0",
-  "publisher": "tomgehrke",
+  "icon": "assets/macshadey-dark-logo.png",
+  "publisher": "tgehrke",
   "author": "Tom Gehrke",
   "engines": {
     "vscode": "^1.80.0"
