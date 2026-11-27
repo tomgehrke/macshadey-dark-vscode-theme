@@ -1,9 +1,9 @@
 {
-  "name": "macshadey-dark",
-  "displayName": "Macshadey Dark",
-  "description": "Dark slate UI with impact-based coloring.",
-  "version": "1.0.0",
-  "icon": "assets/macshadey-dark-logo.png",
+  "name": "macshadey",
+  "displayName": "Macshadey",
+  "description": "Flat slate UI with a single orange accent and impact-based syntax coloring. Dark and light variants, matched to the Macshadey Thunderbird theme.",
+  "version": "1.1.0",
+  "icon": "assets/macshadey-logo.png",
   "publisher": "tgehrke",
   "author": "Tom Gehrke",
   "engines": {
@@ -12,9 +12,19 @@
   "categories": [
     "Themes"
   ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "slate",
+    "macshadey"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/tomgehrke/macshadey-dark-vscode-theme"
+  },
+  "scripts": {
+    "build": "node scripts/build-themes.mjs"
   },
   "contributes": {
     "themes": [
@@ -22,6 +32,11 @@
         "label": "Macshadey Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/macshadey-dark.json"
+      },
+      {
+        "label": "Macshadey Light",
+        "uiTheme": "vs",
+        "path": "./themes/macshadey-light.json"
       }
     ]
   }
