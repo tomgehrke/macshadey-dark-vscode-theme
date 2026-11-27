@@ -22,10 +22,10 @@ so the two applications look like one system side by side.
   status bar) sits on the base colour. Sidebars, panels and the terminal are
   regions floating on it. The editor is the content card on top. Borders
   between panes are painted in the base colour so they read as gutters.
-- **One accent.** Orange is the only accent in the UI: focus rings, badges,
+- **One accent.** Orange is the only accent in the UI: the active tab line,
+  selected list rows, menu and picker highlights, focus rings, badges,
   primary buttons, the cursor, the active line number, find matches and
-  links. Selection and hover use neutral translucent fills, with an orange
-  outline on the focused item, as in Thunderbird.
+  links. Hover uses a neutral translucent fill, as in Thunderbird.
 - **Impact-based syntax colours.** Keywords are red and bold, storage and
   operators orange, functions yellow, numbers cyan, types purple, variables
   blue, strings plain text, punctuation muted. The light theme uses the same
