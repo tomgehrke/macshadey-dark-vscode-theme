@@ -6,30 +6,13 @@ syntax coloring. Ships in two variants:
 - **Macshadey Dark**
 - **Macshadey Light**
 
-Both share their palette with the
-[Macshadey Thunderbird theme](https://github.com/tomgehrke/macshadey-thunderbird),
-so the two applications look like one system side by side.
+Both share their palette with the [Macshadey Thunderbird theme](https://github.com/tomgehrke/macshadey-thunderbird), so the two compliment each other.
 
 ![Macshadey Logo](assets/macshadey-logo.png)
 
 ![Macshadey Dark](assets/preview-dark.png)
 
 ![Macshadey Light](assets/preview-light.png)
-
-## Design
-
-- **Three surfaces.** Window chrome (title bar, activity bar, tab strip,
-  status bar) sits on the base colour. Sidebars, panels and the terminal are
-  regions floating on it. The editor is the content card on top. Borders
-  between panes are painted in the base colour so they read as gutters.
-- **One accent.** Orange is the only accent in the UI: the active tab line,
-  selected list rows, menu and picker highlights, focus rings, badges,
-  primary buttons, the cursor, the active line number, find matches and
-  links. Hover uses a neutral translucent fill, as in Thunderbird.
-- **Impact-based syntax colours.** Keywords are red and bold, storage and
-  operators orange, functions yellow, numbers cyan, types purple, variables
-  blue, strings plain text, punctuation muted. The light theme uses the same
-  hues darkened for a white editor.
 
 ## Installation
 
